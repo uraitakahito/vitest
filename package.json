@@ -50,7 +50,7 @@
     "@vitest/ui": "workspace:*",
     "bumpp": "^9.7.1",
     "changelogithub": "^0.13.11",
-    "esbuild": "^0.24.0",
+    "esbuild": "^0.28.1",
     "eslint": "^9.13.0",
     "magic-string": "^0.30.12",
     "pathe": "^1.1.2",
