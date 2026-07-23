@@ -24,7 +24,7 @@
     "@vueuse/integrations": "^10.9.0",
     "axios": "^0.26.1",
     "debug": "^4.3.4",
-    "immutable": "5.0.0-beta.5",
+    "immutable": "5.1.8",
     "memfs": "^4.8.2",
     "sweetalert2": "^11.6.16",
     "tinyrainbow": "^1.2.0",
